@@ -4,9 +4,9 @@
 
 ---
 
-| | App | What it does | Platform | Get it |
+| | App | What it does | Platform | Get it ([trust the tap first](#install)) |
 |---|---|---|---|---|
-| 1 | **[LocalVoice](https://github.com/Parthmudgal15105/localvoice)** | Offline dictation that understands Hinglish, Hindi and English, and can learn your voice on-device | macOS (Apple Silicon) | `brew install --cask parthmudgal15105/tap/localvoice` |
+| 1 | **[LocalVoice](https://github.com/Parthmudgal15105/localvoice)** | Offline dictation that understands Hinglish, Hindi and English, and can learn your voice on-device | macOS (Apple Silicon) | Build from source (models are ~7 GB) |
 | 2 | **[LoopStudio](https://github.com/Parthmudgal15105/loopstudio)** | Press R, loop it, layer it, export stems that line up in your DAW | macOS · iOS · web | Build from source |
 | 3 | **[Context Gatherer](https://github.com/Parthmudgal15105/contextgatherer)** | ⌘⇧7 turns your screen into AI-ready context (OCR + Accessibility) on your clipboard | macOS 14+ | `brew install --cask parthmudgal15105/tap/contextgatherer` |
 | 4 | **[LocalJudge](https://github.com/Parthmudgal15105/localjudge)** | One click imports Codeforces / AtCoder / CodeChef / CSES samples into VS Code and judges locally | VS Code + Chrome | VS Code Marketplace · Chrome zip in Releases |
@@ -19,9 +19,12 @@
 ## Install
 ```sh
 brew tap parthmudgal15105/tap
-brew install --cask localvoice contextgatherer gym threadmark focus closer appcycle
+brew trust parthmudgal15105/tap      # Homebrew 7+ asks once for any third-party tap
+brew install --cask parthmudgal15105/tap/contextgatherer parthmudgal15105/tap/gym \
+  parthmudgal15105/tap/threadmark parthmudgal15105/tap/focus \
+  parthmudgal15105/tap/closer parthmudgal15105/tap/appcycle
 ```
-Every DMG is signed with a Developer ID, notarized and stapled. Each repo's README also has build-from-source steps.
+Every DMG is signed with a Developer ID, notarized and stapled, and also available from each repo's Releases. Each repo's README also has build-from-source steps.
 
 ## Contribute
 Every repo has issues labelled [`good first issue`](https://github.com/search?q=user%3AParthmudgal15105+label%3A%22good+first+issue%22+state%3Aopen&type=issues), each with the files to look at and a clear finish line. Pick one, comment that you're on it, and open a PR. Ideas and questions go in [Discussions](https://github.com/Parthmudgal15105/open-workshop/discussions).
